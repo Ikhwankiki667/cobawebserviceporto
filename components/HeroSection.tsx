@@ -43,8 +43,7 @@ export default function HeroSection() {
             {/* CTA Buttons */}
             <div className="flex flex-wrap gap-4">
               <a
-                href="/cv/Muhammad_Ikhwan_Fitoriqillah_CV.pdf"
-                download
+                href="/api/download-cv"
                 className="bg-accent text-white px-8 py-3 rounded-lg hover:bg-blue-600 transition-all transform hover:scale-105 inline-flex items-center gap-2"
               >
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -89,11 +88,11 @@ export default function HeroSection() {
             <div className="relative">
               <div className="absolute inset-0 bg-accent/20 rounded-full blur-3xl"></div>
               <Image
-                src="/images/thinking face.png"
+                src="/images/Ikhwan.jpeg"
                 alt="Muhammad Ikhwan Fitoriqillah"
-                width={400}
-                height={400}
-                className="relative rounded-lg"
+                width={300}
+                height={300}
+                className="relative rounded-full object-cover"
                 priority
               />
             </div>

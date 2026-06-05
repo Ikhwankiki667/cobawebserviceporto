@@ -45,8 +45,7 @@ export default function Navbar() {
               </Link>
             ))}
             <a
-              href="/cv/Muhammad_Ikhwan_Fitoriqillah_CV.pdf"
-              download
+              href="/api/download-cv"
               className="bg-accent text-white px-4 py-2 rounded-lg hover:bg-blue-600 transition-colors"
             >
               Download CV
@@ -109,8 +108,7 @@ export default function Navbar() {
               </Link>
             ))}
             <a
-              href="/cv/Muhammad_Ikhwan_Fitoriqillah_CV.pdf"
-              download
+              href="/api/download-cv"
               className="block bg-accent text-white px-4 py-2 rounded-lg hover:bg-blue-600 transition-colors text-center"
             >
               Download CV
